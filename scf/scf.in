@@ -1,0 +1,33 @@
+&CONTROL
+    calculation = 'scf',
+    prefix      = 'mgo',
+    outdir      = '../tmp/',
+    pseudo_dir  = '../pseudo/',
+/
+
+&SYSTEM
+    ibrav       = 1,
+    a           = 4.212,
+    nat         = 2,
+    ntyp        = 2,
+    ecutwfc     = 80.0,
+    occupations = 'smearing',
+    smearing    = 'gaussian',
+    degauss     = 0.01,
+/
+
+&ELECTRONS
+    conv_thr    = 1.0d-6,
+    mixing_beta = 0.7,
+/
+
+ATOMIC_SPECIES
+ Mg   24.305   Mg.pz-hgh.UPF
+ O    15.999   O.pz-hgh.UPF
+
+ATOMIC_POSITIONS {angstrom}
+ Mg   0.000000   0.000000   0.000000
+ O    2.106000   2.106000   2.106000
+
+K_POINTS automatic
+ 24 24 24 0 0 0
